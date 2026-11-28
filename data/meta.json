@@ -1,9 +1,9 @@
 {
   "mode": "mixed_evidence",
-  "last_review_date": "2026-11-28",
-  "last_updated_at": "2026-11-28T22:56:44+09:00",
+  "last_review_date": "2026-11-29",
+  "last_updated_at": "2026-11-29T07:04:34+09:00",
   "source": "Saramin only",
-  "total": 528,
+  "total": 523,
   "removal_policy": "confirmed closed IDs excluded site-wide; past deadlines excluded; verified_open requires evidence; recently_listed has finite date and recent listing evidence",
   "areas": [
     "부산광역시",
@@ -913,13 +913,18 @@
     "55413531",
     "55414489",
     "55415293",
-    "55416012"
+    "55416012",
+    "55417926",
+    "55417587",
+    "55544891",
+    "55606176",
+    "55649092"
   ],
   "visible_categories": {
-    "confirmed_open": 520,
+    "confirmed_open": 515,
     "recent_public_listing": 0,
     "unverified": 8
   },
-  "source_total": 529,
+  "source_total": 524,
   "pending_identity": 1
 }
