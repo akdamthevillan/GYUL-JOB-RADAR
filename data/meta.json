@@ -1,9 +1,9 @@
 {
   "mode": "mixed_evidence",
   "last_review_date": "2026-11-29",
-  "last_updated_at": "2026-11-29T07:04:34+09:00",
+  "last_updated_at": "2026-11-29T12:31:59+09:00",
   "source": "Saramin only",
-  "total": 523,
+  "total": 524,
   "removal_policy": "confirmed closed IDs excluded site-wide; past deadlines excluded; verified_open requires evidence; recently_listed has finite date and recent listing evidence",
   "areas": [
     "부산광역시",
@@ -921,10 +921,10 @@
     "55649092"
   ],
   "visible_categories": {
-    "confirmed_open": 515,
+    "confirmed_open": 516,
     "recent_public_listing": 0,
     "unverified": 8
   },
-  "source_total": 524,
+  "source_total": 525,
   "pending_identity": 1
 }
